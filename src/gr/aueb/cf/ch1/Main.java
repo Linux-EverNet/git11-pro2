@@ -1,15 +1,11 @@
-package gr.aueb.cf;
+package gr.aueb.cf.ch1;
 
 public class Main {
     static void main(String[] args) {
         int a = 5;
         int b = 3;
 
-        sub(a,b);
-
+        System.out.println("Hello coding factoryy");
     }
 
-    public static int sub(int a, int b) {
-        return a-b;
-    }
 }
